@@ -5,7 +5,7 @@ A learning project that predicts which insurance and pension customers are likel
 ## What it does
 - Scores a customer's churn risk from 0 to 100%
 - Lists the 20 highest-risk customers for follow-up
-- Saves every check to a SQLite databse
+- Saves every check to a SQLite database
 - Lets the user change the high-risk threshold with a slider
 
 ## Data
