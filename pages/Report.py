@@ -32,7 +32,7 @@ c2.metric("Churn rate", f"{y.mean():.1%}")
 c3.metric("Recall", f"{recall_score(y_test, pred, zero_division=0):.0%}")
 c4.metric("Precision", f"{precision_score(y_test, pred, zero_division=0):.0%}")
 
-st.subheader("confusion matrix (200 unseen customers)")
+st.subheader("Confusion matrix (200 unseen customers)")
 cm = confusion_matrix(y_test, pred)
 st.table(pd.DataFrame(cm, index=["Actually stayed", "Actually left"], columns=["Predicted stay", "Predicted leave"]))
 
