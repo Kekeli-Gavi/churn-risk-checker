@@ -57,9 +57,10 @@ if st.button("Check risk"):
         st.error("High risk: follow up with this customer")
     else:
         st.success("Lower risk")
-        st.caption("How this customer's risk would change with 0 to 8 complaints")
-        what_if = pd.DataFrame([{**row, "complaints": c} for c in range(0, 9)])[columns]
-        st.line_chart(pd.Series(model.predict_proba(what_if)[:, 1], index=range(0, 9)))
+    
+    st.caption("How this customer's risk would change with 0 to 8 complaints")
+    what_if = pd.DataFrame([{**row, "complaints": c} for c in range(0, 9)])[columns]
+    st.line_chart(pd.Series(model.predict_proba(what_if)[:, 1], index=range(0, 9)))
 
 st.subheader("Recent checks")
 conn = sqlite3.connect("loan_portal.db")
