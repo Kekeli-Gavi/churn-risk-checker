@@ -1,4 +1,5 @@
 # Customer Churn Risk Checker
+https://churn-risk-checker-kg.streamlit.app
 
 A learning project that predicts which insurance and pension customers are likely to leave.
 
